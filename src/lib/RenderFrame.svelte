@@ -714,7 +714,6 @@
 			mode !== FORM_MODE.view &&
 			mode !== FORM_MODE.portalEdit &&
 			mode !== FORM_MODE.portalView &&
-			mode !== FORM_MODE.portalNew &&
 			typeof window !== 'undefined'
 		) {
 			const handleClose = (event: BeforeUnloadEvent) => {
